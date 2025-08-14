@@ -1,0 +1,85 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fafafa;
+  color: #333;
+}
+
+header {
+  background: black;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1em 2em;
+}
+
+header h1 {
+  margin: 0;
+}
+
+nav a {
+  color: white;
+  margin-left: 1em;
+  text-decoration: none;
+}
+
+.hero {
+  background: url('images/hero.jpg') center/cover no-repeat;
+  text-align: center;
+  color: white;
+  padding: 5em 1em;
+}
+
+.btn {
+  background: #ff5733;
+  color: white;
+  padding: 0.7em 1.2em;
+  text-decoration: none;
+  border-radius: 5px;
+  display: inline-block;
+}
+
+.shop {
+  padding: 2em;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5em;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  border: 1px solid #ccc;
+  padding: 1em;
+  width: 250px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.price {
+  font-weight: bold;
+  margin: 0.5em 0;
+}
+
+.about, .contact {
+  padding: 2em;
+  background: #fff;
+}
+
+footer {
+  text-align: center;
+  padding: 1em;
+  background: black;
+  color: white;
+}

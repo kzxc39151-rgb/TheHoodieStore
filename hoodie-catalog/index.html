@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Hoodie Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Hoodie Haven</h1>
+    <nav>
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="hero" class="hero">
+    <h2>Comfy. Stylish. Yours.</h2>
+    <p>Premium hoodies delivered to your doorstep.</p>
+    <a href="#shop" class="btn">View Collection</a>
+  </section>
+
+  <main>
+    <section id="shop" class="shop">
+      <h2>Our Hoodies</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="images/hoodie-black.png" alt="Black Hoodie">
+          <h3>Black Classic Hoodie</h3>
+          <p class="price">₹1,499</p>
+          <a class="btn" href="mailto:support@hoodiehaven.com?subject=Order%20Black%20Classic%20Hoodie">Contact to Order</a>
+        </div>
+        <div class="card">
+          <img src="images/hoodie-grey.png" alt="Grey Hoodie">
+          <h3>Grey Comfort Hoodie</h3>
+          <p class="price">₹1,599</p>
+          <a class="btn" href="mailto:support@hoodiehaven.com?subject=Order%20Grey%20Comfort%20Hoodie">Contact to Order</a>
+        </div>
+        <div class="card">
+          <img src="images/hoodie-white.png" alt="White Hoodie">
+          <h3>White Street Hoodie</h3>
+          <p class="price">₹1,699</p>
+          <a class="btn" href="mailto:support@hoodiehaven.com?subject=Order%20White%20Street%20Hoodie">Contact to Order</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <h2>About Us</h2>
+      <p>We craft premium-quality hoodies with comfort and style in mind. Our mission: to keep you cozy and confident all year round.</p>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:support@hoodiehaven.com">support@hoodiehaven.com</a></p>
+      <p>Instagram: <a href="https://instagram.com/hoodiehaven" target="_blank">@hoodiehaven</a></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Hoodie Haven. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
